@@ -1,5 +1,18 @@
+ASÏNCRONOS: No tienen señal de reloj.
+sincronos: Tienen señal de reloj.
 * Recuerdo sobre circuitos combinacionales: Serie de entradas y dependiendo de las entradas,se producen una salida.
 * CS asíncronos: Se almacena el estado,en donde la salida ya no depende de las entradas,sino del instante de tiempo.para guardar ese instante de tiempo(es la variable **Q sub T)**,se usan los biestables.
 * Para actualizar ese estado interno**(Q sub T)**,se utilizará **Q sub T+incremento de T**.
 * Las entradas se representan por **E sub T**.
 * La salida se representa por **S sub T**.La salida se representa por :**S sub T=f1(E sub T,Q sub T)**
+## Para hacer un circuito secuencial asícrono debemos seguir estos pasos:
+1. Especificaciones de funcionamiento.
+2. Identificación de las variables E/S
+3. Codificación de las variables E/S.
+4. Diseño de la tabla de fases y simplificarla.
+5. Tabla de fusión y el diagrama de fusión.
+6. Tabla de fusión codificada y el diagrama de transiciones.
+7. Determinar el número de variables de internas.
+8. Hacer la tabla de fusión codificada y completa.
+9. Hacer la tabla de verdad y los circuitos combinacionales de E/S.
+10. Implementar el circuito.
