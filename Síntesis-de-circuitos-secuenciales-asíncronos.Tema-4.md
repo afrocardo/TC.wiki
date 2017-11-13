@@ -10,7 +10,15 @@ sincronos: Tienen señal de reloj.
 2. Identificación de las variables E/S
 3. Codificación de las variables E/S.
 4. Diseño de la tabla de fases y simplificarla.
+Se simplifica para saber si hay estados equivalentes.Si no hay se pasa directamente a la tabla de fusión.
 5. Tabla de fusión y el diagrama de fusión.
+Pero,para construir la tabla de fusión,primero hay que diseñar el diagrama de fusión.
+Tabla de condición de fusión.
+X* X* X X -
+X  -  X - - 
+-------------
+X* X* X X -
+Si cumple esa tabla se borra una de las filas que son fusionables.
 6. Tabla de fusión codificada y el diagrama de transiciones.
 7. Determinar el número de variables de internas.
 8. Hacer la tabla de fusión codificada y completa.
