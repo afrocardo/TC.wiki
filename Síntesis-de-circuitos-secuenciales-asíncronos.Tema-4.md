@@ -25,4 +25,6 @@ Si cumple esa tabla se borra una de las filas que son fusionables.
 7. Determinar el número de variables de internas.
 8. Hacer la tabla de fusión codificada y completa.
 9. Hacer la tabla de verdad y los circuitos combinacionales de E/S.
+*Se hace la tabla de verdad con A,B,QT,QT+incrementoT,Salida L.
+*Hacer el mapa de karnaugh  y las cominaciones que faltan de la tabla de verdad ponerlas con terminos independientes.Los 1's de QT+incrementoT son los que se ponen en la tabla de karnaugh.
 10. Implementar el circuito.
