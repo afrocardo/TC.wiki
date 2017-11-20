@@ -1,0 +1,1 @@
+ES un componente que permite guardar durante un tiempo un valor.
